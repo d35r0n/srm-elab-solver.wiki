@@ -34,6 +34,7 @@ type `python --version` and press enter and you'll be shown the version of insta
 7. Now Once you have repositioned the windows so that Terminal is taking left half of the screen and Chrome is taking right half of the screen, then come to the Terminal window (PowerShell or Command Prompt window) and press Enter where it says to do so.
 8. The program will start running and solving your program and now you just have to sit back and relax while the program solves for you.
 ## Troubleshooting
+0. Outdated chromedriver.exe or outdated Chrome Browser: If the terminal shows error about the chromedriver being outdated or that it was made for some other version of chrome, follow this link: https://chromedriver.chromium.org/downloads to download the latest chromedriver and also, before downloading, check your chrome version by going to settings and clicking "about chrome" option. Then match with the version of chromedriver.exe and download it, replace it with the one in the folder before.
 1. First off, It is almost impossible for the program to go in an infinite loop since It only uses for loops but if you want to close the program for any reason before it completes its execution, then just click on the Terminal Window and press CTRL+C or just close the Terminal Window.
 2. Now since I told you my program isn't the best of all, from my inspection, my program can basically break due to two main reasons(if you set it up correctly):
    1. Different Resolution of Screens
